@@ -1,0 +1,4 @@
+.claude/
+__pycache__/
+*.pyc
+"链接发给我，例如：git@github.com"
